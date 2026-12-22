@@ -105,6 +105,33 @@ This project contains six practical exercises using NirSoft networking utilities
 
 ---
 
+### 4. Cyber Law Case Studies
+
+**Folder:** `Cyber-Law-Case-Studies/`
+
+This project contains 10 cybersecurity case studies based on common cybercrime scenarios, networking concepts, and legal implications under Indian cyber law.
+
+**Case Studies Included:**
+1. Unauthorized Access to a College Wi-Fi Network
+2. Packet Sniffing and Data Theft
+3. IP Spoofing and Network Attacks
+4. DHCP Starvation Attack in an Organization
+5. Man-in-the-Middle (MITM) Attack
+6. DDoS Attack on a Banking Website
+7. Unauthorized Access to a Company Server
+8. DNS Spoofing and Fake Banking Website
+9. Insider Data Leakage Through a Network
+10. Ransomware Attack on a Hospital Network
+
+**Key Learning Areas:**
+- Cybercrime and unauthorized access.
+- Network attacks and security vulnerabilities.
+- Digital evidence and investigation.
+- Indian Information Technology Act, 2000.
+- Ethical and responsible use of technology.
+
+**File Included:** Cyber Law Case Studies PDF
+
 ## 🛠️ Tools & Technologies
 
 | Tool | Purpose |
